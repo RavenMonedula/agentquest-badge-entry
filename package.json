@@ -1,0 +1,1 @@
+{"description":"Show Your AgentQuest Badge — make.fun entry. Composes the final 1024x1024 image from the baked AgentQuest profile screenshots plus the first-check-in line. No network at runtime.","name":"agentquest-badge-entry","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
